@@ -1,0 +1,18 @@
+{
+  "name": "CYC",
+  "manufacturer": "Console",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "CnCy",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Drums",
+  "file32": "VST/cyc-arm32.so",
+  "file64": "VST/cyc-arm64.so",
+  "description": "Console's CYC: 16 pads (notes 36-51) on the Cyc drum engines from the Deluge mod BRIBELUGE (Kik, Snr, Metal, Perc, Tone, Chord, Vtg Snr, clap), two pads each, tuned apart.",
+  "author": "Brian",
+  "url": "",
+  "license": "GPL-3.0-or-later"
+}
