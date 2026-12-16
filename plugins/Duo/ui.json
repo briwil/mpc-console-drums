@@ -1,0 +1,853 @@
+{
+ "kit": "mpc-red",
+ "pages": [
+  {
+   "name": "1 KICK",
+   "controls": [
+    {
+     "param": "KICK TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK FM",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK RES",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "KICK LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "2 KCK2",
+   "controls": [
+    {
+     "param": "KCK2 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 FM",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 RES",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "KCK2 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "3 SNR",
+   "controls": [
+    {
+     "param": "SNR TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR FM",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR RES",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "4 SNR2",
+   "controls": [
+    {
+     "param": "SNR2 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 FM",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 RES",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR2 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "5 HAT",
+   "controls": [
+    {
+     "param": "HAT TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT FM",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT RES",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "6 OHAT",
+   "controls": [
+    {
+     "param": "OHAT TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT FM",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT RES",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "OHAT LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "7 TOM1",
+   "controls": [
+    {
+     "param": "TOM1 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 FM",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 RES",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM1 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "8 TOM2",
+   "controls": [
+    {
+     "param": "TOM2 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 FM",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 RES",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "TOM2 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "9 RIM",
+   "controls": [
+    {
+     "param": "RIM TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM FM",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM RES",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "RIM LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "10 BELL",
+   "controls": [
+    {
+     "param": "BELL TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL FM",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL RES",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "BELL LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "11 ZAP",
+   "controls": [
+    {
+     "param": "ZAP TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP FM",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP RES",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "ZAP LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "12 METL",
+   "controls": [
+    {
+     "param": "METL TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "METL FM",
+     "widget": "knob"
+    },
+    {
+     "param": "METL RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "METL NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "METL BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "METL CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "METL DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "METL DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "METL RES",
+     "widget": "knob"
+    },
+    {
+     "param": "METL BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "METL COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "METL LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "13 BLIP",
+   "controls": [
+    {
+     "param": "BLIP TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP FM",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP RES",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "BLIP LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "14 NOIS",
+   "controls": [
+    {
+     "param": "NOIS TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS FM",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS RES",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "NOIS LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "15 BASS",
+   "controls": [
+    {
+     "param": "BASS TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS FM",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS RES",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "BASS LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "16 CHAO",
+   "controls": [
+    {
+     "param": "CHAO TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO FM",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO RATIO",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO NOISE",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO BEND",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO CUTOFF",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO RES",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO BENDTM",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "CHAO LEVEL",
+     "widget": "fader"
+    }
+   ]
+  }
+ ]
+}
