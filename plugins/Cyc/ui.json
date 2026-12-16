@@ -1,0 +1,661 @@
+{
+ "kit": "mpc-red",
+ "pages": [
+  {
+   "name": "1 KIK",
+   "controls": [
+    {
+     "param": "KIK COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "KIK SHAPE",
+     "widget": "knob"
+    },
+    {
+     "param": "KIK SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "KIK CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "KIK DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "KIK DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "KIK TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "KIK PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "KIK LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "2 SNR",
+   "controls": [
+    {
+     "param": "SNR COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR SHAPE",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "SNR PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "SNR LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "3 CLP",
+   "controls": [
+    {
+     "param": "CLP BODY",
+     "widget": "knob"
+    },
+    {
+     "param": "CLP BALANCE",
+     "widget": "knob"
+    },
+    {
+     "param": "CLP CRUNCH",
+     "widget": "knob"
+    },
+    {
+     "param": "CLP BODY ENV",
+     "widget": "knob"
+    },
+    {
+     "param": "CLP DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "CLP DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "CLP TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "CLP PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "CLP LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "4 HAT",
+   "controls": [
+    {
+     "param": "HAT COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT SHAPE",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "HAT PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "HAT LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "5 OPN",
+   "controls": [
+    {
+     "param": "OPN COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "OPN SHAPE",
+     "widget": "knob"
+    },
+    {
+     "param": "OPN SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "OPN CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "OPN DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "OPN DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "OPN TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "OPN PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "OPN LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "6 PRC",
+   "controls": [
+    {
+     "param": "PRC COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "PRC SHAPE",
+     "widget": "knob"
+    },
+    {
+     "param": "PRC SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "PRC CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "PRC DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "PRC DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "PRC TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "PRC PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "PRC LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "7 TON",
+   "controls": [
+    {
+     "param": "TON COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "TON SHAPE",
+     "widget": "knob"
+    },
+    {
+     "param": "TON SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "TON CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "TON DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "TON DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "TON TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "TON PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "TON LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "8 CHD",
+   "controls": [
+    {
+     "param": "CHD COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "CHD CHORD",
+     "widget": "knob"
+    },
+    {
+     "param": "CHD SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "CHD CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "CHD DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "CHD DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "CHD TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "CHD PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "CHD LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "9 KK2",
+   "controls": [
+    {
+     "param": "KK2 COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "KK2 SHAPE",
+     "widget": "knob"
+    },
+    {
+     "param": "KK2 SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "KK2 CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "KK2 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "KK2 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "KK2 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "KK2 PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "KK2 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "10 SN2",
+   "controls": [
+    {
+     "param": "SN2 COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "SN2 SHAPE",
+     "widget": "knob"
+    },
+    {
+     "param": "SN2 SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "SN2 CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "SN2 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "SN2 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "SN2 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "SN2 PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "SN2 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "11 VSN",
+   "controls": [
+    {
+     "param": "VSN INHARM",
+     "widget": "knob"
+    },
+    {
+     "param": "VSN COMPLEX",
+     "widget": "knob"
+    },
+    {
+     "param": "VSN SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "VSN ENV",
+     "widget": "knob"
+    },
+    {
+     "param": "VSN DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "VSN DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "VSN TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "VSN PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "VSN LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "12 VS2",
+   "controls": [
+    {
+     "param": "VS2 INHARM",
+     "widget": "knob"
+    },
+    {
+     "param": "VS2 COMPLEX",
+     "widget": "knob"
+    },
+    {
+     "param": "VS2 SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "VS2 ENV",
+     "widget": "knob"
+    },
+    {
+     "param": "VS2 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "VS2 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "VS2 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "VS2 PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "VS2 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "13 CP2",
+   "controls": [
+    {
+     "param": "CP2 BODY",
+     "widget": "knob"
+    },
+    {
+     "param": "CP2 BALANCE",
+     "widget": "knob"
+    },
+    {
+     "param": "CP2 CRUNCH",
+     "widget": "knob"
+    },
+    {
+     "param": "CP2 BODY ENV",
+     "widget": "knob"
+    },
+    {
+     "param": "CP2 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "CP2 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "CP2 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "CP2 PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "CP2 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "14 PR2",
+   "controls": [
+    {
+     "param": "PR2 COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "PR2 SHAPE",
+     "widget": "knob"
+    },
+    {
+     "param": "PR2 SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "PR2 CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "PR2 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "PR2 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "PR2 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "PR2 PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "PR2 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "15 TN2",
+   "controls": [
+    {
+     "param": "TN2 COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "TN2 SHAPE",
+     "widget": "knob"
+    },
+    {
+     "param": "TN2 SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "TN2 CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "TN2 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "TN2 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "TN2 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "TN2 PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "TN2 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  },
+  {
+   "name": "16 CH2",
+   "controls": [
+    {
+     "param": "CH2 COLOR",
+     "widget": "knob"
+    },
+    {
+     "param": "CH2 CHORD",
+     "widget": "knob"
+    },
+    {
+     "param": "CH2 SWEEP",
+     "widget": "knob"
+    },
+    {
+     "param": "CH2 CONTOUR",
+     "widget": "knob"
+    },
+    {
+     "param": "CH2 DECAY",
+     "widget": "knob"
+    },
+    {
+     "param": "CH2 DRIVE",
+     "widget": "knob"
+    },
+    {
+     "param": "CH2 TUNE",
+     "widget": "knob"
+    },
+    {
+     "param": "CH2 PUNCH",
+     "widget": "switch"
+    },
+    {
+     "param": "CH2 LEVEL",
+     "widget": "fader"
+    }
+   ]
+  }
+ ]
+}
